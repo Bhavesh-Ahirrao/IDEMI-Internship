@@ -1,0 +1,30 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+communication_log.txt
+
+# Environment/Config (Optional: user might want to hide DB credentials if they were sensitive, but here they are in db_connect.php)
+# config.php
+
+# PHP temporary/upload folders
+images/uploads/*
+!images/uploads/.gitkeep
+
+# VS Code
+.vscode/
+
+# Temporary debug scripts
+apply_schema_fix.php
+check_db_state.php
+debug_google_json.php
+deduplicate_admissions.php
+final_check.php
+google_data_debug.json
+migrate_admissions_followup.php
+migrate_followup.php
+verify_sync.php
+check_batches_db.php
+verify_courses_db.php
