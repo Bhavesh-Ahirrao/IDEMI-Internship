@@ -74,4 +74,4 @@ This system bridges the gap between flexible lead capture and robust academic ma
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
-*Developed during Internship - [Your Name]*
+*Developed during Internship - [Bhavesh]
